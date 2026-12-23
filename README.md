@@ -37,6 +37,11 @@ licensing: **[DESIGN.md](DESIGN.md)**.
 
 ## Quick start
 
+**Ready to run:** the [`stage-6` release](https://github.com/pa1wbu/UniFLEX-6309-on-Terasic-DE0-FPGA/releases/tag/stage-6)
+has the compiled configuration files `uf_de0.sof` (JTAG) and `uf_de0.pof` (EPCS4
+flash). With those you can skip step 1 and need no Quartus installation beyond the
+Programmer and its USB-Blaster driver.
+
 1. **Build the FPGA:** open `quartus/uf_de0.qpf` in Quartus II 13.1 and run Start
    Compilation.
 2. **Program it:** load `quartus/output_files/uf_de0.sof` over JTAG (RUN/PROG
