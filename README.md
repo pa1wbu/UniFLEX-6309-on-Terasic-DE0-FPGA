@@ -1,4 +1,4 @@
-# UniFLEX on a Terasic DE0
+# UniFLEX on a Terasic DE0 FPGA board
 
 An FPGA recreation of Kees Schoenmakers' **CPU09** UniFLEX system on a Terasic DE0
 board (Altera Cyclone III EP3C16). It runs TSC UniFLEX, the Unix-like multi-user
