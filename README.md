@@ -2,7 +2,7 @@
 
 An FPGA recreation of Kees Schoenmakers' **CPU09** UniFLEX system on a Terasic DE0
 board (Altera Cyclone III EP3C16). It runs TSC UniFLEX, the Unix-like multi-user
-operating system for the 6809 family, unmodified: Kees's UniBUG boot ROM, boot
+operating system for the 6809 family, unmodified. Kees's UniBUG boot ROM, boot
 block, kernel and disk image run as they are, from an SD card, up to multi-user
 login.
 
@@ -54,7 +54,7 @@ Programmer and its USB-Blaster driver.
    the card. At the single-user prompt `++`, Ctrl-D starts multi-user mode;
    `root` logs in without a password.
 
-Always run `sync` before reset or power-off: the kernel caches disk blocks.
+Always run `sync` before reset or power-off: Uniflex caches disk blocks.
 
 ## Board controls and indicators
 
