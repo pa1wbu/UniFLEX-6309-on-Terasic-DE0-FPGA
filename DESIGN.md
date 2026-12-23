@@ -339,9 +339,10 @@ Final figures for stage 6, from Quartus II 13.1:
 | `quartus/` | Quartus II 13.1 project, pin and timing constraints, programming notes |
 | `sim/` | GHDL test benches (`tb_lockstep`, `tb_soc`, `tb_de0`, `tb_sdram`), SDRAM, SD card and disk models |
 | `tools/` | lockstep scripts, the random and directed test generators, the reference-model build (`tools/ref`, see its README), `ufemu`, `ufs.py` (reads a UniFLEX file system on the PC), and the patch scripts that turned cpu09l into cpu09h (`patch_6309_a/b/c.py`, kept as a record of the changes) |
-| `bitstreams/stage-6/` | compiled `.sof` and `.pof` for the DE0, with checksums (GPL v3) |
 | `docs/` | this document's figures |
 
+* **Ready to run:** compiled `uf_de0.sof` and `uf_de0.pof` are attached to the
+  [`stage-6` release](https://github.com/pa1wbu/UniFLEX-6309-on-Terasic-DE0-FPGA/releases/tag/stage-6).
 * **FPGA:** open `quartus/uf_de0.qpf` in Quartus II 13.1 Web Edition and compile.
   Program the `.sof` over JTAG, or the `.pof` into the EPCS4 with the RUN/PROG
   switch on PROG.
