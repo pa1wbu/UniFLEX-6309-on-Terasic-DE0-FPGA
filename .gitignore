@@ -1,0 +1,27 @@
+# simulation build products
+sim/soc*/
+sim/de0/
+*.cf
+*.o
+*.so
+# tool binaries (built by tools/ref/build*.sh)
+tools/reftrace
+tools/ufemu
+__pycache__/
+# Quartus output
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+quartus/*.qws
+quartus/*.rpt
+quartus/*.summary
+quartus/*.smsg
+quartus/*.done
+quartus/*.jdi
+quartus/*.pin
+quartus/*.sld
+quartus/greybox_tmp/
+# disk images: get them from Kees Schoenmakers' repository, do not commit them
+*.img
+*.img.zip
